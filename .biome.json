@@ -1,0 +1,14 @@
+{
+  "formatter": {
+    "enabled": true
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "react/no-unused-prop-types": "error",
+      "react/no-unsafe": "error",
+      "typescript/no-explicit-any": "error"
+    }
+  }
+}
